@@ -18,5 +18,5 @@
  * @return int32x2_t The result of the rounding halving addition, returned as an 32-bit signed integer vector.
  */
 int32x2_t vrhadd_s32_rvv(int32x2_t a, int32x2_t b) {
-    return __riscv_vaadd_vv_i32m1(a, b, VLEN_2);
+    return __riscv_vaadd_vv_i32m1(a, b, __RISCV_VXRM_RNU, VLEN_2);
 }

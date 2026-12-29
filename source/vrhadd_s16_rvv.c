@@ -18,5 +18,5 @@
  * @return int16x4_t The result of the rounding halving addition, returned as an 16-bit signed integer vector.
  */
 int16x4_t vrhadd_s16_rvv(int16x4_t a, int16x4_t b) {
-    return __riscv_vaadd_vv_i16m1(a, b, VLEN_4);
+    return __riscv_vaadd_vv_i16m1(a, b, __RISCV_VXRM_RNU, VLEN_4);
 }
