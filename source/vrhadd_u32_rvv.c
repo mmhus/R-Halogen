@@ -18,5 +18,5 @@
  * @return uint32x2_t The result of the rounding halving addition, returned as an 32-bit unsigned integer vector.
  */
 uint32x2_t vrhadd_u32_rvv(uint32x2_t a, uint32x2_t b) {
-    return __riscv_vaaddu_vv_u32m1(a, b, VLEN_2);
+    return __riscv_vaaddu_vv_u32m1(a, b, __RISCV_VXRM_RNU, VLEN_2);
 }

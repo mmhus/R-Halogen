@@ -18,5 +18,5 @@
  * @return uint16x8_t The result of the rounding halving addition, returned as a 128-bit vector of 16-bit unsigned integers.
  */
 uint16x8_t vrhaddq_u16_rvv(uint16x8_t a, uint16x8_t b) {
-    return __riscv_vaaddu_vv_u16m1(a, b, VLEN_8);
+    return __riscv_vaaddu_vv_u16m1(a, b, __RISCV_VXRM_RNU, VLEN_8);
 }

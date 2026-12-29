@@ -18,5 +18,5 @@
  * @return int8x16_t The result of the rounding halving addition, returned as a 128-bit vector of 8-bit signed integers.
  */
 int8x16_t vrhaddq_s8_rvv(int8x16_t a, int8x16_t b) {
-    return __riscv_vaadd_vv_i8m1(a, b, VLEN_16);
+    return __riscv_vaadd_vv_i8m1(a, b, __RISCV_VXRM_RNU, VLEN_16);
 }

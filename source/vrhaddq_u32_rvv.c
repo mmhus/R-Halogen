@@ -18,5 +18,5 @@
  * @return uint32x4_t The result of the rounding halving addition, returned as a 128-bit vector of 32-bit unsigned integers.
  */
 uint32x4_t vrhaddq_u32_rvv(uint32x4_t a, uint32x4_t b) {
-    return __riscv_vaaddu_vv_u32m1(a, b, VLEN_4);
+    return __riscv_vaaddu_vv_u32m1(a, b, __RISCV_VXRM_RNU, VLEN_4);
 }
